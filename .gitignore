@@ -1,0 +1,11 @@
+node_modules
+.next
+.env.local
+.DS_Store
+
+# extra
+.env
+.env.*
+!.env.example
+out/
+dist/
